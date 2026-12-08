@@ -544,8 +544,8 @@ function applyLanguage(lang) {
     openArticleModal(activeModalIndex);
   }
 
-  if (typeof achievementsAnimated !== 'undefined' && achievementsAnimated && achievementsGrid) {
-    achievementsGrid.querySelectorAll('.achievement-num[data-count-target]').forEach((el) => {
+  if (typeof growthTableAnimated !== 'undefined' && growthTableAnimated && growthTableCard) {
+    growthTableCard.querySelectorAll('[data-count-target]').forEach((el) => {
       const target = Number(el.getAttribute('data-count-target'));
       el.textContent = formatAchievementValue(el, target);
     });
@@ -631,9 +631,9 @@ function switchPage(pageKey, scrollToTop = true) {
     storyStatsAnimated = true;
     animateCounterGroup(storyStats, 2600);
   }
-  if (pageKey === 'publishment' && typeof achievementsGrid !== 'undefined' && achievementsGrid && !achievementsAnimated) {
-    achievementsAnimated = true;
-    animateCounterGroup(achievementsGrid, 2600);
+  if (pageKey === 'publishment' && typeof growthTableCard !== 'undefined' && growthTableCard && !growthTableAnimated) {
+    growthTableAnimated = true;
+    animateCounterGroup(growthTableCard, 2600);
   }
 }
 
@@ -1226,8 +1226,8 @@ if ('IntersectionObserver' in window) {
 
 // Count-Up Animation (0 -> target on scroll, slower smooth pace)
 const storyStats = document.getElementById('storyStats');
-const achievementsGrid = document.getElementById('achievementsGrid');
-let achievementsAnimated = false;
+const growthTableCard = document.getElementById('growthTableCard');
+let growthTableAnimated = false;
 let storyStatsAnimated = false;
 
 function formatAchievementValue(el, value) {
@@ -1235,19 +1235,23 @@ function formatAchievementValue(el, value) {
   const suffix = el.getAttribute('data-count-suffix') || '';
   const decimals = Number(el.getAttribute('data-count-decimals') || 0);
   const useSep = el.getAttribute('data-count-sep') === 'true';
-  const isCurrency = el.getAttribute('data-count-currency') === 'true';
+  const isApprox = el.getAttribute('data-count-approx') === 'true';
+  const isRevenue = el.getAttribute('data-count-revenue') === 'true';
 
-  if (isCurrency) {
+  if (isRevenue) {
     const numStr = value.toFixed(decimals);
     if (currentLang === 'en') {
-      return `~IDR ${numStr} Billion`;
+      return `IDR ${numStr}B (2025)`;
     }
-    return `~Rp ${numStr.replace('.', ',')} Miliar`;
+    return `Rp ${numStr.replace('.', ',')} M (2025)`;
   }
 
   let formatted = Math.round(value).toString();
   if (useSep) {
     formatted = Math.round(value).toLocaleString(currentLang === 'en' ? 'en-US' : 'id-ID');
+  }
+  if (isApprox) {
+    return currentLang === 'en' ? `Approx. ${formatted}` : `Sekitar ${formatted}`;
   }
   return `${prefix}${formatted}${suffix}`;
 }
@@ -1309,8 +1313,8 @@ observeCounterGroup(storyStats, () => {
   storyStatsAnimated = true;
 }, 2600);
 
-observeCounterGroup(achievementsGrid, () => {
-  achievementsAnimated = true;
+observeCounterGroup(growthTableCard, () => {
+  growthTableAnimated = true;
 }, 2600);
 
 // Initialize on load
