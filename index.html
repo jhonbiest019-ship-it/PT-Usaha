@@ -1,0 +1,1110 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="meta.title">PT Usaha Barokah Bersama — Beras Berkualitas &amp; Pertanian Indonesia</title>
+  <meta
+    name="description"
+    id="metaDesc"
+    content="PT Usaha Barokah Bersama (UBB) adalah perusahaan keluarga Indonesia di Sragen, Jawa Tengah yang bergerak di bidang perdagangan beras berkualitas, kemitraan petani, dan distribusi nasional."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="PT Usaha Barokah Bersama — Beras Berkualitas & Pertanian Indonesia" />
+  <meta
+    property="og:description"
+    content="Berakar pada Pertanian Lokal. Berkembang di Seluruh Indonesia. Perdagangan beras berkualitas dan kemitraan petani dari Sragen, Jawa Tengah."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <!-- Top-Left: 3-Dots Category Menu + Brand -->
+      <div class="header-left">
+        <div class="category-menu-wrapper" id="categoryMenuWrapper">
+          <button
+            type="button"
+            class="dots-menu-btn"
+            id="dotsMenuBtn"
+            aria-label="Menu Kategori"
+            aria-expanded="false"
+            aria-controls="categoryDropdown"
+          >
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </button>
+
+          <div
+            class="category-dropdown"
+            id="categoryDropdown"
+            aria-label="Kategori Menu"
+          >
+            <nav class="category-list" aria-label="Daftar Kategori">
+              <a href="#beranda" class="category-item active" data-page="home">
+                <span class="cat-num">01</span>
+                <span data-i18n="cat.home">Beranda</span>
+              </a>
+              <a href="#our-story" class="category-item" data-page="story">
+                <span class="cat-num">02</span>
+                <span data-i18n="cat.story">Kisah Kami</span>
+              </a>
+              <a href="#our-leadership" class="category-item" data-page="leadership">
+                <span class="cat-num">03</span>
+                <span data-i18n="cat.leadership">Kepemimpinan Kami</span>
+              </a>
+              <a href="#our-vision" class="category-item" data-page="visionMission">
+                <span class="cat-num">04</span>
+                <span data-i18n="cat.visionMission">Visi &amp; Misi Kami</span>
+              </a>
+              <a href="#our-business" class="category-item" data-page="business">
+                <span class="cat-num">05</span>
+                <span data-i18n="cat.business">Kegiatan Usaha Kami</span>
+              </a>
+              <a href="#our-products" class="category-item" data-page="products">
+                <span class="cat-num">06</span>
+                <span data-i18n="cat.products">Produk Kami</span>
+              </a>
+              <a href="#our-farmers" class="category-item" data-page="farmers">
+                <span class="cat-num">07</span>
+                <span data-i18n="cat.farmers">Petani Kami</span>
+              </a>
+              <a href="#publishment" class="category-item" data-page="publishment">
+                <span class="cat-num">08</span>
+                <span data-i18n="cat.publishment">Publikasi</span>
+              </a>
+              <a href="#journal" class="category-item category-item-highlight" data-page="journal">
+                <span class="cat-num">09</span>
+                <span data-i18n="cat.journal">Wawasan &amp; Jurnal</span>
+                <span class="cat-new-badge" data-i18n="cat.newBadge">Baru</span>
+              </a>
+              <a href="#contacts" class="category-item" data-page="contacts">
+                <span class="cat-num">10</span>
+                <span data-i18n="cat.contacts">Hubungi Kami</span>
+              </a>
+            </nav>
+          </div>
+        </div>
+
+        <a href="#beranda" class="brand" data-page-link="home" aria-label="PT Usaha Barokah Bersama">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="18" cy="18" r="17" stroke="currentColor" stroke-width="1.8" />
+              <path d="M18 27V11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              <path d="M18 14C14.5 14 12 11.5 12 8.5C15 8.5 17.5 10.5 18 14Z" fill="currentColor" />
+              <path d="M18 18C21.5 18 24 15.5 24 12.5C21 12.5 18.5 14.5 18 18Z" fill="currentColor" />
+              <path d="M18 22C14.5 22 12 19.5 12 16.5C15 16.5 17.5 18.5 18 22Z" fill="currentColor" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong class="brand-name">PT Usaha Barokah Bersama</strong>
+            <small class="brand-tag" data-i18n="brand.tag">Sragen • Jawa Tengah</small>
+          </span>
+        </a>
+      </div>
+
+      <!-- Top-Right: Language Switcher (Default ID, toggleable to EN) -->
+      <div class="header-actions">
+        <div class="lang-switcher" role="group" aria-label="Pilihan Bahasa">
+          <button
+            type="button"
+            class="lang-btn active"
+            data-lang="id"
+            aria-pressed="true"
+            title="Bahasa Indonesia"
+          >
+            <span class="lang-code">ID</span>
+          </button>
+          <button
+            type="button"
+            class="lang-btn"
+            data-lang="en"
+            aria-pressed="false"
+            title="English"
+          >
+            <span class="lang-code">EN</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section with 4 HQ Images -->
+    <section class="hero" id="beranda">
+      <div class="hero-slides" id="heroSlides" aria-hidden="true">
+        <div class="hero-slide active">
+          <img
+            src="assets/images/hero-1.jpg"
+            alt="Hamparan sawah terasering hijau pegunungan Indonesia"
+            fetchpriority="high"
+          />
+        </div>
+        <div class="hero-slide">
+          <img
+            src="assets/images/hero-2.jpg"
+            alt="Pemandangan pagi terasering sawah dengan latar gunung dan irigasi alami"
+          />
+        </div>
+        <div class="hero-slide">
+          <img
+            src="assets/images/hero-3.jpg"
+            alt="Petani Indonesia menanam padi dengan penuh dedikasi di lahan subur"
+          />
+        </div>
+        <div class="hero-slide">
+          <img
+            src="assets/images/hero-4.jpg"
+            alt="Kebersamaan petani tradisional merawat tanaman padi hijau"
+          />
+        </div>
+      </div>
+
+      <div class="hero-overlay"></div>
+
+      <!-- Top-Center Official Logo (original shape & colors) -->
+      <div class="hero-logo-top">
+        <img
+          src="assets/images/logo.png"
+          alt="Logo PT Usaha Barokah Bersama"
+          class="hero-logo-img"
+        />
+      </div>
+
+      <div class="container hero-content">
+        <span class="hero-badge" data-i18n="hero.badge">
+          PT Usaha Barokah Bersama
+        </span>
+        <h1 class="hero-title" data-i18n="hero.title">
+          Tumbuh Bersama. Menghadirkan Kualitas. Memberdayakan Petani.
+        </h1>
+        <p class="hero-subtitle" data-i18n="hero.subtitle">
+          Berakar pada Pertanian Lokal. Berkembang di Seluruh Indonesia.
+        </p>
+        <div class="hero-cta">
+          <a href="#our-products" class="btn btn-primary" data-page-link="products" data-i18n="hero.ctaPrimary">
+            Lihat Produk Kami
+          </a>
+          <a href="#contacts" class="btn btn-outline" data-page-link="contacts" data-i18n="hero.ctaSecondary">
+            Hubungi Kami
+          </a>
+        </div>
+      </div>
+
+      <!-- Hero Slider Controls -->
+      <div class="hero-controls">
+        <button
+          type="button"
+          class="hero-arrow"
+          id="heroPrev"
+          aria-label="Slide sebelumnya"
+        >
+          &#8592;
+        </button>
+        <div class="hero-dots" id="heroDots" role="tablist" aria-label="Pilih gambar hero">
+          <button type="button" class="hero-dot active" data-slide="0" aria-label="Gambar 1"></button>
+          <button type="button" class="hero-dot" data-slide="1" aria-label="Gambar 2"></button>
+          <button type="button" class="hero-dot" data-slide="2" aria-label="Gambar 3"></button>
+          <button type="button" class="hero-dot" data-slide="3" aria-label="Gambar 4"></button>
+        </div>
+        <button
+          type="button"
+          class="hero-arrow"
+          id="heroNext"
+          aria-label="Slide berikutnya"
+        >
+          &#8594;
+        </button>
+      </div>
+    </section>
+
+    <!-- Our Products Section (Each product displayed individually) -->
+    <section class="section" id="our-products">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="products.eyebrow">Produk Kami</span>
+          <h2 class="section-title" data-i18n="products.title">
+            Produk Kami — Kualitas yang Dapat Anda Percaya
+          </h2>
+          <p class="section-desc" data-i18n="products.desc">
+            Di PT. Usaha Barokah Bersama, kami berkomitmen untuk menyediakan produk beras berkualitas yang memenuhi beragam kebutuhan rumah tangga, pengecer, pedagang grosir, serta pelanggan komersial di Indonesia.
+          </p>
+        </div>
+
+        <div class="prod-story-box">
+          <p data-i18n="products.p2">
+            Portofolio produk kami mencerminkan dedikasi kami terhadap kualitas produk, pengadaan yang bertanggung jawab, dan distribusi yang dapat diandalkan.
+          </p>
+          <p data-i18n="products.p3">
+            Kami terus berupaya menjaga konsistensi produk, meningkatkan penawaran produk, serta membangun kemitraan agar produk beras kami dapat menjangkau pelanggan di seluruh Indonesia.
+          </p>
+          <p data-i18n="products.p4">
+            Mulai dari konsumsi rumah tangga hingga distribusi komersial, kami bertujuan untuk menghadirkan solusi beras yang tepercaya, didukung oleh praktik bisnis yang berorientasi pada kualitas.
+          </p>
+        </div>
+
+        <div class="prod-portfolio-card">
+          <h3 class="prod-sub-title" data-i18n="products.portfolioTitle">Portofolio Produk Kami</h3>
+          <p class="prod-sub-desc" data-i18n="products.portfolioDesc">
+            Kami menawarkan lebih dari 20 jenis produk, dengan beragam varietas dan pilihan kemasan yang dirancang untuk memenuhi kebutuhan pelanggan dan pasar yang berbeda-beda.
+          </p>
+
+          <h4 class="prod-cat-heading" data-i18n="products.catTitle">Kategori Produk</h4>
+          <ul class="prod-cat-grid">
+            <li class="prod-cat-item"><span class="biz-num">01</span><span data-i18n="products.c1">Beras Premium</span></li>
+            <li class="prod-cat-item"><span class="biz-num">02</span><span data-i18n="products.c2">Beras Kualitas Standar</span></li>
+            <li class="prod-cat-item"><span class="biz-num">03</span><span data-i18n="products.c3">Varietas Beras Pilihan</span></li>
+            <li class="prod-cat-item"><span class="biz-num">04</span><span data-i18n="products.c4">Varietas Beras Aromatik (Wangi)</span></li>
+            <li class="prod-cat-item"><span class="biz-num">05</span><span data-i18n="products.c5">Beras Kemasan Ritel</span></li>
+            <li class="prod-cat-item"><span class="biz-num">06</span><span data-i18n="products.c6">Pasokan Beras Grosir</span></li>
+            <li class="prod-cat-item"><span class="biz-num">07</span><span data-i18n="products.c7">Beras Komersial dalam Jumlah Besar (Bulk)</span></li>
+            <li class="prod-cat-item"><span class="biz-num">08</span><span data-i18n="products.c8">Pilihan Produk Khusus</span></li>
+          </ul>
+          <p class="prod-cat-note" data-i18n="products.catNote">
+            Nama produk, varietas beras, ukuran kemasan, dan spesifikasi akhir ditampilkan sesuai dengan katalog produk resmi perusahaan.
+          </p>
+        </div>
+
+        <div class="products-grid">
+          <article class="product-card">
+            <span class="product-num">01</span>
+            <div class="product-img-wrap">
+              <img src="assets/images/products/putri-bintang-premium.png" alt="Putri Bintang Beras Premium" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <span class="product-tag" data-i18n="prod.tag.premium">Beras Premium</span>
+              <h3 class="product-title">Putri Bintang — Premium</h3>
+              <p class="product-meta" data-i18n="prod.meta.clean">Bersih, Pulen &amp; Alami</p>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <span class="product-num">02</span>
+            <div class="product-img-wrap">
+              <img src="assets/images/products/putri-bintang-medium.png" alt="Putri Bintang Beras Medium" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <span class="product-tag" data-i18n="prod.tag.medium">Beras Medium</span>
+              <h3 class="product-title">Putri Bintang — Medium</h3>
+              <p class="product-meta" data-i18n="prod.meta.daily">Pilihan Tepat Sehari-hari</p>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <span class="product-num">03</span>
+            <div class="product-img-wrap">
+              <img src="assets/images/products/beras-premium-ikan.png" alt="Beras Premium Kemasan Biru" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <span class="product-tag" data-i18n="prod.tag.premium">Beras Premium</span>
+              <h3 class="product-title" data-i18n="prod.p3.title">Beras Premium (Edisi Biru)</h3>
+              <p class="product-meta" data-i18n="prod.meta.clean">Bersih, Pulen &amp; Alami</p>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <span class="product-num">04</span>
+            <div class="product-img-wrap">
+              <img src="assets/images/products/beras-medium-ikan.png" alt="Beras Medium Kemasan Oranye" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <span class="product-tag" data-i18n="prod.tag.medium">Beras Medium</span>
+              <h3 class="product-title" data-i18n="prod.p4.title">Beras Medium (Edisi Oranye)</h3>
+              <p class="product-meta" data-i18n="prod.meta.daily">Pilihan Tepat Sehari-hari</p>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <span class="product-num">05</span>
+            <div class="product-img-wrap">
+              <img src="assets/images/products/betren-hijau.png" alt="Be Tren Beras Pesantren Hijau 5kg" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <span class="product-tag" data-i18n="prod.tag.pesantren">Beras Pesantren</span>
+              <h3 class="product-title">Be Tren — Hijau (5 kg)</h3>
+              <p class="product-meta" data-i18n="prod.meta.maklon">Mitra Maklon • Beras Medium</p>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <span class="product-num">06</span>
+            <div class="product-img-wrap">
+              <img src="assets/images/products/betren-biru.png" alt="Be Tren Beras Pesantren Biru 5kg" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <span class="product-tag" data-i18n="prod.tag.pesantren">Beras Pesantren</span>
+              <h3 class="product-title">Be Tren — Biru (5 kg)</h3>
+              <p class="product-meta" data-i18n="prod.meta.maklon">Mitra Maklon • Beras Medium</p>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <span class="product-num">07</span>
+            <div class="product-img-wrap">
+              <img src="assets/images/products/putri-lawu-medium.png" alt="Putri Lawu Beras Medium 5kg" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <span class="product-tag" data-i18n="prod.tag.medium">Beras Medium</span>
+              <h3 class="product-title">Putri Lawu — Medium (5 kg)</h3>
+              <p class="product-meta" data-i18n="prod.meta.maklon">Mitra Maklon • Kemasan 5 kg</p>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <span class="product-num">08</span>
+            <div class="product-img-wrap">
+              <img src="assets/images/products/putri-lawu-premium.png" alt="Putri Lawu Beras Premium 5kg" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <span class="product-tag" data-i18n="prod.tag.premium">Beras Premium</span>
+              <h3 class="product-title">Putri Lawu — Premium (5 kg)</h3>
+              <p class="product-meta" data-i18n="prod.meta.maklon">Mitra Maklon • Kemasan 5 kg</p>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <span class="product-num">09</span>
+            <div class="product-img-wrap">
+              <img src="assets/images/products/nexbio-merah.png" alt="NEX Bio Special Fragrant Rice Merah" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <span class="product-tag" data-i18n="prod.tag.fragrant">Beras Aromatik</span>
+              <h3 class="product-title">NEX Bio — Red Gold</h3>
+              <p class="product-meta">Special Fragrant Rice</p>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <span class="product-num">10</span>
+            <div class="product-img-wrap">
+              <img src="assets/images/products/nexbio-hitam.png" alt="NEX Bio Black Gold" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <span class="product-tag" data-i18n="prod.tag.fragrant">Beras Aromatik</span>
+              <h3 class="product-title">NEX Bio — Black Gold</h3>
+              <p class="product-meta">Special Fragrant Rice</p>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <span class="product-num">11</span>
+            <div class="product-img-wrap">
+              <img src="assets/images/products/nexbio-biru.png" alt="NEX Bio Blue" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <span class="product-tag" data-i18n="prod.tag.fragrant">Beras Aromatik</span>
+              <h3 class="product-title">NEX Bio — Blue</h3>
+              <p class="product-meta">Special Fragrant Rice</p>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <span class="product-num">12</span>
+            <div class="product-img-wrap">
+              <img src="assets/images/products/nexbio-hijau.png" alt="NEX Bio Green" loading="lazy" />
+            </div>
+            <div class="product-body">
+              <span class="product-tag" data-i18n="prod.tag.fragrant">Beras Aromatik</span>
+              <h3 class="product-title">NEX Bio — Green</h3>
+              <p class="product-meta">Special Fragrant Rice</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="prod-commitment-card">
+          <h3 class="prod-sub-title" data-i18n="products.commitTitle">Komitmen Produk Kami</h3>
+          <ul class="prod-commit-grid">
+            <li class="prod-commit-item"><span class="biz-num">01</span><span data-i18n="products.k1">Kualitas produk yang konsisten.</span></li>
+            <li class="prod-commit-item"><span class="biz-num">02</span><span data-i18n="products.k2">Pengadaan yang bertanggung jawab.</span></li>
+            <li class="prod-commit-item"><span class="biz-num">03</span><span data-i18n="products.k3">Koordinasi pasokan yang dapat diandalkan.</span></li>
+            <li class="prod-commit-item"><span class="biz-num">04</span><span data-i18n="products.k4">Harga yang kompetitif dan wajar.</span></li>
+            <li class="prod-commit-item"><span class="biz-num">05</span><span data-i18n="products.k5">Distribusi yang berorientasi pada pelanggan.</span></li>
+            <li class="prod-commit-item"><span class="biz-num">06</span><span data-i18n="products.k6">Pengembangan produk secara berkelanjutan.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Homepage Introduction -->
+    <section class="section section-alt intro-section" id="pengenalan">
+      <div class="container">
+        <div class="intro-box">
+          <span class="section-eyebrow" data-i18n="intro.eyebrow">Tentang Perusahaan</span>
+          <h2 class="section-title" data-i18n="intro.heading">
+            PT Usaha Barokah Bersama
+          </h2>
+          <p class="intro-lead" data-i18n="intro.p1">
+            PT Usaha Barokah Bersama adalah perusahaan keluarga Indonesia yang bergerak di bidang perdagangan beras dan usaha pertanian, dengan kantor pusat di Sragen, Jawa Tengah. Didirikan pada tahun 2020, kami menghubungkan para pelaku produksi pertanian dengan pasar yang lebih luas melalui pengadaan hasil pertanian yang bertanggung jawab, operasional yang berorientasi pada kualitas, serta jaringan distribusi nasional yang terus berkembang.
+          </p>
+          <p class="intro-quote" data-i18n="intro.p2">
+            Bisnis kami dibangun atas keyakinan sederhana: para pelaku di balik produksi pertanian Indonesia berhak mendapatkan pengakuan, kesempatan yang adil, dan pertumbuhan yang berkelanjutan.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. Our Story -->
+    <section class="section section-alt" id="our-story">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">01</span>
+          <h2 class="section-title" data-i18n="story.heading">
+            Kisah Kami — Dibangun dengan Tujuan, Berkembang Melalui Komitmen
+          </h2>
+        </div>
+
+        <div class="story-stats" id="storyStats">
+          <div class="stat-item">
+            <span class="stat-num" data-count-target="2019">0</span>
+            <span class="stat-label" data-i18n="story.stat1">Awal Visi di Sragen</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num" data-count-target="2020">0</span>
+            <span class="stat-label" data-i18n="story.stat2">Pendirian Perusahaan</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num" data-count-target="200" data-count-suffix="+">0+</span>
+            <span class="stat-label" data-i18n="story.stat3">Mitra Bisnis Nasional</span>
+          </div>
+        </div>
+
+        <div class="story-content">
+          <p data-i18n="story.p1">
+            Kisah PT. Usaha Barokah Bersama (UBB) berawal pada tahun 2019, dari sebuah visi yang kemudian melahirkan perusahaan ini pada tahun 2020.
+          </p>
+          <p data-i18n="story.p2">
+            Tumbuh besar di Sragen, Jawa Tengah, pendiri kami, Ibu Indria Melati, memiliki kedekatan dengan masyarakat pertanian di wilayah tersebut. Beliau menyaksikan secara langsung dedikasi, kerja keras, dan ketangguhan para petani padi lokal yang bekerja tanpa lelah sepanjang musim tanam untuk mengolah lahan dan menghasilkan beras.
+          </p>
+          <p data-i18n="story.p3">
+            Namun, beliau juga melihat adanya tantangan yang cukup besar. Meskipun telah bekerja keras, banyak petani masih memiliki keterbatasan dalam mengakses pasar yang lebih luas, memperoleh peluang usaha yang memadai, serta mendapatkan pengakuan atas kontribusi mereka. Hasil pertanian mereka sering kali dipasarkan tanpa apresiasi yang sepadan terhadap para petani dan proses panjang di balik produksinya.
+          </p>
+          <p class="story-emphasis" data-i18n="story.em1">
+            Dari sinilah muncul sebuah pemikiran baru.
+          </p>
+          <p data-i18n="story.p4">
+            Alih-alih sekadar menjalankan usaha perdagangan beras, muncul gagasan untuk membangun perusahaan yang mampu menciptakan hubungan lebih kuat antara petani, kegiatan produksi pertanian, dan pasar yang lebih luas. Dengan semangat tersebut, PT Usaha Barokah Bersama didirikan pada tahun 2020 sebagai perusahaan keluarga yang berakar di Sragen.
+          </p>
+          <p data-i18n="story.p5">
+            Sejak awal berdirinya, perusahaan berfokus pada pembangunan kemitraan dengan petani lokal, pengembangan sistem pengadaan yang dapat diandalkan, peningkatan akses pasar, serta penciptaan peluang agar para pelaku pertanian dapat berkembang bersama perusahaan.
+          </p>
+          <p data-i18n="story.p6">
+            Seiring berjalannya waktu, komitmen tersebut berkembang melampaui komunitas lokal. Apa yang awalnya merupakan inisiatif regional kini telah berkembang menjadi jaringan usaha nasional yang terus bertumbuh, dengan lebih dari 200 mitra bisnis di seluruh Indonesia serta portofolio proyek berjalan dalam jumlah yang signifikan.
+          </p>
+          <p data-i18n="story.p7">
+            Saat ini, PT Usaha Barokah Bersama terus mempertahankan tujuan awalnya: memperkuat kemitraan pertanian, menyediakan produk beras berkualitas, serta menciptakan peluang usaha berkelanjutan bagi masyarakat yang berkontribusi terhadap sektor pertanian Indonesia.
+          </p>
+          <p data-i18n="story.p8">
+            Ke depan, kami berambisi untuk tumbuh menjadi perusahaan nasional yang semakin kuat dan secara bertahap memperluas jangkauan ke pasar internasional melalui peningkatan standar, pengembangan operasional, dan kesiapan ekspor.
+          </p>
+          <blockquote class="story-closing" data-i18n="story.closing">
+            Akar kami tetap berada di Sragen, tetapi visi kami melangkah jauh melampauinya.
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Our Vision -->
+    <section class="section" id="our-vision">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">02</span>
+          <h2 class="section-title" data-i18n="cat.vision">Visi Kami</h2>
+        </div>
+
+        <div class="vision-box">
+          <p class="vision-lead" data-i18n="vision.p1">
+            Menjadi perusahaan perdagangan beras dan usaha pertanian Indonesia yang terkemuka, terpercaya, dan diakui secara internasional, dengan berlandaskan kualitas, integritas, dan pertumbuhan berkelanjutan.
+          </p>
+          <div class="vision-details">
+            <p data-i18n="vision.p2">
+              Kami membayangkan masa depan di mana para pelaku pertanian Indonesia memiliki akses pasar yang lebih luas, kemampuan produksi yang semakin baik, serta peluang yang lebih besar untuk berkembang. Melalui penguatan kemitraan pertanian, pemanfaatan teknologi pertanian modern, dan pengembangan usaha yang bertanggung jawab, kami berupaya berkontribusi dalam membangun ekosistem pertanian yang lebih kuat dan kompetitif.
+            </p>
+            <p data-i18n="vision.p3">
+              Ambisi jangka panjang kami adalah memperluas kehadiran di pasar nasional, membangun hubungan bisnis internasional, dan memperoleh posisi yang terpercaya di pasar pertanian global, tanpa melupakan komunitas dan para petani yang menjadi inspirasi perjalanan kami.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Our Mission -->
+    <section class="section section-alt" id="our-mission">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">03</span>
+          <h2 class="section-title" data-i18n="cat.mission">Misi Kami</h2>
+        </div>
+
+        <div class="mission-grid">
+          <article class="mission-card">
+            <span class="mission-num">01</span>
+            <h3 class="mission-title" data-i18n="mission.m1.title">Kualitas Tanpa Kompromi</h3>
+            <p class="mission-desc" data-i18n="mission.m1.desc">
+              Menjaga standar mutu yang konsisten di seluruh produk serta proses pengadaan, penanganan, dan distribusi kami.
+            </p>
+          </article>
+
+          <article class="mission-card">
+            <span class="mission-num">02</span>
+            <h3 class="mission-title" data-i18n="mission.m2.title">Harga Wajar &amp; Kompetitif</h3>
+            <p class="mission-desc" data-i18n="mission.m2.desc">
+              Menghadirkan beras berkualitas yang terjangkau bagi konsumen Indonesia melalui penetapan harga yang wajar dan berkelanjutan.
+            </p>
+          </article>
+
+          <article class="mission-card">
+            <span class="mission-num">03</span>
+            <h3 class="mission-title" data-i18n="mission.m3.title">Pengembangan Petani</h3>
+            <p class="mission-desc" data-i18n="mission.m3.desc">
+              Mendukung petani lokal melalui koneksi pasar yang lebih kuat, pendampingan praktis, serta peluang peningkatan produktivitas pertanian.
+            </p>
+          </article>
+
+          <article class="mission-card">
+            <span class="mission-num">04</span>
+            <h3 class="mission-title" data-i18n="mission.m4.title">Praktik Pertanian Modern</h3>
+            <p class="mission-desc" data-i18n="mission.m4.desc">
+              Mendorong akses terhadap teknologi pertanian yang tepat guna, metode budidaya yang lebih baik, serta praktik produksi yang lebih efisien.
+            </p>
+          </article>
+
+          <article class="mission-card">
+            <span class="mission-num">05</span>
+            <h3 class="mission-title" data-i18n="mission.m5.title">Dukungan Petani Berkelanjutan</h3>
+            <p class="mission-desc" data-i18n="mission.m5.desc">
+              Menjalankan program dukungan petani yang berkesinambungan dengan memberikan bantuan rutin serta berkontribusi pada kesejahteraan dan pengembangan mitra tani kami.
+            </p>
+          </article>
+
+          <article class="mission-card">
+            <span class="mission-num">06</span>
+            <h3 class="mission-title" data-i18n="mission.m6.title">Pertumbuhan Bisnis Bertanggung Jawab</h3>
+            <p class="mission-desc" data-i18n="mission.m6.desc">
+              Membangun kemitraan yang andal, memperkuat standar operasional, serta memperluas jaringan distribusi kami di seluruh Indonesia.
+            </p>
+          </article>
+
+          <article class="mission-card mission-card-wide">
+            <span class="mission-num">07</span>
+            <h3 class="mission-title" data-i18n="mission.m7.title">Kesiapan Internasional</h3>
+            <p class="mission-desc" data-i18n="mission.m7.desc">
+              Mengembangkan standar, kapabilitas, dan kemitraan secara bertahap untuk berpartisipasi dalam perdagangan pertanian internasional.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Our Business -->
+    <section class="section" id="our-business">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">04</span>
+          <h2 class="section-title" data-i18n="biz.heading">
+            Kegiatan Usaha Kami — Menghubungkan Produksi Pertanian dengan Pasar
+          </h2>
+          <p class="section-desc" data-i18n="biz.intro1">
+            PT. Usaha Barokah Bersama bergerak di bidang perdagangan beras dan distribusi hasil pertanian, dengan fokus pada pengadaan, pengembangan produk, koordinasi pasokan, dan distribusi.
+          </p>
+        </div>
+
+        <div class="biz-box">
+          <p class="biz-lead" data-i18n="biz.intro2">
+            Kegiatan usaha kami berpusat pada pembangunan hubungan yang dapat diandalkan antara produsen pertanian, pemasok, pedagang grosir, pengecer, dan pembeli komersial.
+          </p>
+
+          <ul class="biz-list">
+            <li class="biz-item">
+              <span class="biz-num">01</span>
+              <span data-i18n="biz.b1">Pengadaan dan pembelian beras.</span>
+            </li>
+            <li class="biz-item">
+              <span class="biz-num">02</span>
+              <span data-i18n="biz.b2">Pengembangan produk beras dan pengelolaan portofolio produk.</span>
+            </li>
+            <li class="biz-item">
+              <span class="biz-num">03</span>
+              <span data-i18n="biz.b3">Koordinasi rantai pasok pertanian.</span>
+            </li>
+            <li class="biz-item">
+              <span class="biz-num">04</span>
+              <span data-i18n="biz.b4">Distribusi grosir dan eceran.</span>
+            </li>
+            <li class="biz-item">
+              <span class="biz-num">05</span>
+              <span data-i18n="biz.b5">Kemitraan antarbisnis.</span>
+            </li>
+            <li class="biz-item">
+              <span class="biz-num">06</span>
+              <span data-i18n="biz.b6">Pengembangan hubungan dengan pemasok dan petani.</span>
+            </li>
+            <li class="biz-item biz-item-wide">
+              <span class="biz-num">07</span>
+              <span data-i18n="biz.b7">Persiapan untuk perdagangan internasional dan kegiatan ekspor di masa mendatang.</span>
+            </li>
+          </ul>
+
+          <p class="biz-closing" data-i18n="biz.closing">
+            Melalui kegiatan tersebut, kami berupaya menjaga kelancaran pasokan sekaligus menyediakan produk yang sesuai dengan kebutuhan dan harapan pelanggan.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Our Farmers -->
+    <section class="section section-alt" id="our-farmers">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">05</span>
+          <h2 class="section-title" data-i18n="farmers.heading">
+            Tumbuh Bersama Petani Kami
+          </h2>
+          <p class="section-desc" data-i18n="farmers.p1">
+            Di PT. Usaha Barokah Bersama, kami percaya bahwa kemajuan pertanian berawal dari masyarakat yang mengolah lahan.
+          </p>
+        </div>
+
+        <div class="farmers-box">
+          <div class="farmers-intro">
+            <p data-i18n="farmers.p2">
+              Hubungan kami dengan para petani melampaui sekadar pengadaan dan pembelian konvensional. Kami membangun kemitraan pertanian jangka panjang yang menghargai kontribusi mereka, memperluas peluang pasar, serta mendukung perkembangan mereka secara berkelanjutan.
+            </p>
+            <p data-i18n="farmers.p3">
+              Melalui Farmer Support Programme (FSP), kami bangga dapat memberikan dukungan rutin kepada mitra tani serta mendorong perbaikan praktik budidaya, akses teknologi yang tepat guna, dan peningkatan produktivitas.
+            </p>
+          </div>
+
+          <h3 class="farmers-sub" data-i18n="farmers.focusTitle">Fokus Pendekatan Kami:</h3>
+
+          <ul class="farmers-list">
+            <li class="farmers-item">
+              <span class="biz-num">01</span>
+              <span data-i18n="farmers.f1">Membangun hubungan jangka panjang dengan petani lokal.</span>
+            </li>
+            <li class="farmers-item">
+              <span class="biz-num">02</span>
+              <span data-i18n="farmers.f2">Mendorong akses yang lebih baik terhadap peluang komersial.</span>
+            </li>
+            <li class="farmers-item">
+              <span class="biz-num">03</span>
+              <span data-i18n="farmers.f3">Mendukung penerapan teknologi pertanian yang tepat guna.</span>
+            </li>
+            <li class="farmers-item">
+              <span class="biz-num">04</span>
+              <span data-i18n="farmers.f4">Mendorong metode budidaya dan produksi yang lebih baik.</span>
+            </li>
+            <li class="farmers-item">
+              <span class="biz-num">05</span>
+              <span data-i18n="farmers.f5">Memberikan bantuan keuangan rutin melalui inisiatif dukungan petani kami.</span>
+            </li>
+            <li class="farmers-item">
+              <span class="biz-num">06</span>
+              <span data-i18n="farmers.f6">Menghargai kontribusi petani di seluruh rantai pasok.</span>
+            </li>
+          </ul>
+
+          <blockquote class="story-closing" data-i18n="farmers.closing">
+            Kami percaya bahwa bisnis pertanian yang kuat berawal dari petani yang kuat. Kemajuan mereka merupakan bagian penting dari pertumbuhan kami.
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Our Leadership & Management Team -->
+    <section class="section" id="our-leadership">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">06</span>
+          <h2 class="section-title" data-i18n="lead.heading">
+            Tim Kepemimpinan dan Manajemen Kami
+          </h2>
+          <p class="section-desc" data-i18n="lead.p1">
+            Di PT. Usaha Barokah Bersama, kami percaya bahwa kepemimpinan yang kuat, manajemen yang efektif, dan tanggung jawab bersama merupakan fondasi utama bagi pertumbuhan usaha yang berkelanjutan.
+          </p>
+        </div>
+
+        <div class="leadership-box">
+          <div class="leadership-intro">
+            <p data-i18n="lead.p2">
+              Tim manajemen kami menjalankan fungsi kepemimpinan, pengawasan operasional, pengelolaan sumber daya manusia, serta koordinasi administratif guna memastikan pengembangan kegiatan usaha berjalan secara efektif.
+            </p>
+            <p data-i18n="lead.p3">
+              Sebagai perusahaan keluarga Indonesia, kami menjunjung tinggi profesionalisme, akuntabilitas, kerja sama tim, dan komitmen bersama terhadap tujuan jangka panjang perusahaan.
+            </p>
+            <p data-i18n="lead.p4">
+              Struktur organisasi kami dirancang untuk mendukung pengambilan keputusan yang efektif, koordinasi operasional, serta pengembangan berkelanjutan kegiatan perdagangan dan distribusi hasil pertanian.
+            </p>
+          </div>
+
+          <!-- Organizational Tree Chart -->
+          <div class="tree-card" id="teamTreeCard">
+            <h3 class="structure-title tree-heading" data-i18n="tree.heading">
+              Bagan Struktur Organisasi — Tim Kami
+            </h3>
+
+            <div class="org-tree" role="region" aria-label="Bagan Struktur Organisasi">
+              <!-- Level 1: Top Leader (Forest Green Card) -->
+              <div class="tree-box tree-box-root">
+                <span class="tree-box-role" data-i18n="tree.r0">DIREKTUR UTAMA</span>
+                <span class="tree-box-name">H. Indria Melati, SE</span>
+              </div>
+
+              <div class="tree-arrow" aria-hidden="true">&#8595;</div>
+
+              <!-- Level 2: Directors (Gold-bordered Dark Forest Cards) -->
+              <div class="tree-grid-directors">
+                <div class="tree-box tree-box-director">
+                  <span class="tree-box-role" data-i18n="tree.r1">DIREKTUR KEUANGAN</span>
+                  <span class="tree-box-name">Wahyu Wardana, SE</span>
+                </div>
+                <div class="tree-box tree-box-director">
+                  <span class="tree-box-role" data-i18n="tree.r2">DIREKTUR OPERASIONAL</span>
+                  <span class="tree-box-name">Faradina Virdania, S.TT.</span>
+                </div>
+                <div class="tree-box tree-box-director">
+                  <span class="tree-box-role" data-i18n="tree.r3">DIREKTUR PEMASARAN</span>
+                  <span class="tree-box-name">Zulhaq Ramadhan, S.Kom</span>
+                </div>
+              </div>
+
+              <div class="tree-arrow" aria-hidden="true">&#8595;</div>
+
+              <!-- Level 3: Operations & Staff (Warm Ivory Rounded Cards) -->
+              <div class="tree-grid-staff">
+                <div class="tree-box tree-box-ivory">
+                  <span class="tree-box-role" data-i18n="tree.r4">KEPALA PRODUKSI</span>
+                  <span class="tree-box-name">Biso</span>
+                </div>
+                <div class="tree-box tree-box-ivory">
+                  <span class="tree-box-role" data-i18n="tree.r5">KEPALA GUDANG</span>
+                  <span class="tree-box-name">Agus</span>
+                </div>
+                <div class="tree-box tree-box-ivory">
+                  <span class="tree-box-role" data-i18n="tree.r6">OPERATOR MESIN</span>
+                  <span class="tree-box-name">Tapeh</span>
+                </div>
+                <div class="tree-box tree-box-ivory">
+                  <span class="tree-box-role" data-i18n="tree.r7">ADMIN</span>
+                  <span class="tree-box-name">Meva</span>
+                </div>
+                <div class="tree-box tree-box-ivory">
+                  <span class="tree-box-role" data-i18n="tree.r8">KARYAWAN</span>
+                  <span class="tree-box-name">Gimin</span>
+                </div>
+                <div class="tree-box tree-box-ivory">
+                  <span class="tree-box-role" data-i18n="tree.r9">KARYAWAN</span>
+                  <span class="tree-box-name">Sutik</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Publishment -->
+    <section class="section section-alt" id="publishment">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">07</span>
+          <h2 class="section-title" data-i18n="pub.corpTitle">
+            Publikasi &amp; Kegiatan Korporasi
+          </h2>
+          <p class="section-desc" data-i18n="pub.corpP1">
+            Kami percaya bahwa pembelajaran berkelanjutan, keterlibatan profesional, dan pertukaran pengetahuan merupakan hal penting bagi pengembangan bisnis yang bertanggung jawab.
+          </p>
+        </div>
+
+        <div class="corp-box">
+          <p data-i18n="pub.corpP2">
+            Bagian ini menyoroti partisipasi perusahaan kami dalam seminar profesional, acara industri, kegiatan pengembangan bisnis, serta berbagai agenda korporasi penting lainnya.
+          </p>
+          <p data-i18n="pub.corpP3">
+            Melalui kegiatan-kegiatan tersebut, kami berkomitmen untuk terus memperluas wawasan, memperkuat relasi profesional, serta mengidentifikasi peluang bagi pengembangan perusahaan secara berkelanjutan.
+          </p>
+        </div>
+
+        <div class="pub-divider"></div>
+
+        <div class="section-header">
+          <h3 class="section-subtitle" data-i18n="pub.heading">
+            Bertumbuh Melalui Kemitraan. Digerakkan oleh Hasil Nyata.
+          </h3>
+          <p class="section-desc" data-i18n="pub.intro">
+            Sejak berdiri pada tahun 2020, PT. Usaha Barokah Bersama terus mengembangkan operasional, memperluas hubungan komersial, serta memperkuat posisinya di sektor perdagangan dan distribusi beras Indonesia.
+          </p>
+        </div>
+
+        <div class="achievements-grid" id="achievementsGrid">
+          <div class="achievement-card">
+            <span class="achievement-num" data-count-target="200" data-count-suffix="+">200+</span>
+            <p class="achievement-label" data-i18n="pub.a1">
+              Mitra bisnis di seluruh Indonesia
+            </p>
+          </div>
+          <div class="achievement-card">
+            <span class="achievement-num" data-count-target="375" data-count-prefix="~">~375</span>
+            <p class="achievement-label" data-i18n="pub.a2">
+              Proyek bisnis yang sedang berjalan
+            </p>
+          </div>
+          <div class="achievement-card">
+            <span class="achievement-num" data-count-target="1500" data-count-suffix="+" data-count-sep="true">1.500+</span>
+            <p class="achievement-label" data-i18n="pub.a3">
+              Petani dalam jaringan pengadaan kami
+            </p>
+          </div>
+          <div class="achievement-card">
+            <span class="achievement-num" data-count-target="20" data-count-suffix="+">20+</span>
+            <p class="achievement-label" data-i18n="pub.a4">
+              Produk beras dalam portofolio kami
+            </p>
+          </div>
+          <div class="achievement-card achievement-card-wide">
+            <span
+              class="achievement-num"
+              data-i18n="pub.a5num"
+              data-count-target="3.3"
+              data-count-decimals="1"
+              data-count-currency="true"
+            >~Rp 3,3 Miliar</span>
+            <p class="achievement-label" data-i18n="pub.a5">
+              Perkiraan pendapatan penjualan yang dihasilkan pada tahun 2025
+            </p>
+          </div>
+        </div>
+
+        <!-- Growth & Future Targets Table -->
+        <div class="growth-table-card">
+          <table class="growth-table">
+            <thead>
+              <tr>
+                <th data-i18n="pub.th.indicator">Indikator</th>
+                <th data-i18n="pub.th.current">Posisi Saat Ini</th>
+                <th data-i18n="pub.th.target">Target Masa Depan</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="gt-indicator" data-i18n="pub.t1.ind">Mitra Bisnis</td>
+                <td class="gt-num">200+</td>
+                <td class="gt-target gt-num">300+</td>
+              </tr>
+              <tr>
+                <td class="gt-indicator" data-i18n="pub.t2.ind">Jaringan Petani</td>
+                <td class="gt-num" data-i18n="pub.t2.cur">1.500+</td>
+                <td class="gt-target gt-num" data-i18n="pub.t2.tar">2.000+</td>
+              </tr>
+              <tr>
+                <td class="gt-indicator" data-i18n="pub.t3.ind">Produk Beras</td>
+                <td class="gt-num">20+</td>
+                <td class="gt-target gt-num">30+</td>
+              </tr>
+              <tr>
+                <td class="gt-indicator" data-i18n="pub.t4.ind">Proyek Berjalan</td>
+                <td class="gt-num" data-i18n="pub.t4.cur">Sekitar 375</td>
+                <td class="gt-target gt-num">500+</td>
+              </tr>
+              <tr>
+                <td class="gt-indicator" data-i18n="pub.t5.ind">Pendapatan Tahunan</td>
+                <td class="gt-num" data-i18n="pub.t5.cur">Rp 3,3 M (2025)</td>
+                <td class="gt-target" data-i18n="pub.t5.tar">Akan Dikonfirmasi</td>
+              </tr>
+              <tr>
+                <td class="gt-indicator" data-i18n="pub.t6.ind">Jangkauan Geografis</td>
+                <td data-i18n="pub.t6.cur">Indonesia</td>
+                <td class="gt-target" data-i18n="pub.t6.tar">Pasar Internasional</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="pub-closing" data-i18n="pub.closing">
+          Angka-angka ini mencerminkan komitmen kami dalam membangun jaringan pasokan pertanian yang andal, memperkuat hubungan bisnis, serta menciptakan peluang pertumbuhan jangka panjang.
+        </p>
+      </div>
+    </section>
+
+    <!-- 8. Insights & Agricultural Journal -->
+    <section class="section" id="journal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">08</span>
+          <h2 class="section-title" data-i18n="journal.heading">
+            Wawasan &amp; Jurnal Pertanian
+          </h2>
+          <p class="section-desc" data-i18n="journal.desc">
+            Artikel dan perspektif mengenai rantai pasok beras, standar kualitas, pemberdayaan petani, teknologi pertanian modern, serta peluang perdagangan global.
+          </p>
+        </div>
+
+        <div class="journal-grid" id="journalGrid"></div>
+      </div>
+    </section>
+
+    <!-- 9. Contacts -->
+    <section class="section section-alt" id="contacts">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">09</span>
+          <h2 class="section-title" data-i18n="contacts.heading">Hubungi Kami</h2>
+          <p class="section-desc" data-i18n="contacts.intro">
+            Untuk pertanyaan seputar bisnis, informasi produk, kemitraan distribusi, hubungan dengan pemasok, serta urusan korporat lainnya, silakan hubungi tim kami melalui saluran resmi berikut.
+          </p>
+        </div>
+
+        <div class="contacts-grid">
+          <div class="contact-card">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z" />
+                <circle cx="12" cy="10" r="2.5" />
+              </svg>
+            </span>
+            <h3 class="contact-label" data-i18n="contacts.officeLabel">
+              Kantor Terdaftar / Alamat Bisnis
+            </h3>
+            <p class="contact-company">PT. Usaha Barokah Bersama (UBB)</p>
+            <p class="contact-value" data-i18n="contacts.address">
+              Ngijo, Kedangwaduk-Karangmalang, Kabupaten Sragen 57222, Jawa Tengah, Republik Indonesia
+            </p>
+          </div>
+
+          <div class="contact-card">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z" />
+              </svg>
+            </span>
+            <h3 class="contact-label" data-i18n="contacts.channelLabel">
+              Saluran Resmi
+            </h3>
+            <p class="contact-value">
+              <strong data-i18n="contacts.telLabel">Telepon:</strong>
+              <a href="tel:+622712026528" class="contact-link">(0271) 202-6528</a>
+            </p>
+            <p class="contact-value">
+              <strong>Email:</strong>
+              <a href="mailto:contact@usahabarokahbersama.com" class="contact-link">
+                contact@usahabarokahbersama.com
+              </a>
+            </p>
+            <div class="contact-actions">
+              <a
+                href="mailto:contact@usahabarokahbersama.com"
+                class="btn btn-primary"
+                data-i18n="contacts.emailBtn"
+              >
+                Kirim Email
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-card contact-card-wide">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="4" y="3" width="16" height="18" rx="2" />
+                <path d="M8 7h8M8 11h8M8 15h5" />
+              </svg>
+            </span>
+            <h3 class="contact-label" data-i18n="contacts.legalLabel">
+              Registrasi Bisnis
+            </h3>
+            <div class="legal-items">
+              <p class="contact-value">
+                <strong data-i18n="contacts.nibLabel">Nomor Induk Berusaha (NIB):</strong>
+                <span class="legal-num">1290000200696</span>
+              </p>
+              <p class="contact-value">
+                <strong data-i18n="contacts.npwpLabel">Nomor Pokok Wajib Pajak (NPWP):</strong>
+                <span class="legal-num">0956325732528000</span>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Google Maps Business Location -->
+        <div class="map-card">
+          <div class="map-header">
+            <div>
+              <h3 class="map-title" data-i18n="contacts.mapTitle">Lokasi Kantor Kami</h3>
+              <p class="map-sub" data-i18n="contacts.address">
+                Ngijo, Kedangwaduk-Karangmalang, Kabupaten Sragen 57222, Jawa Tengah, Republik Indonesia
+              </p>
+            </div>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Ngijo+Kedangwaduk+Karangmalang+Sragen+57222+Central+Java+Indonesia"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary map-ext-btn"
+              data-i18n="contacts.mapBtn"
+            >
+              Buka di Google Maps
+            </a>
+          </div>
+          <div class="map-frame-wrap">
+            <iframe
+              title="Lokasi PT Usaha Barokah Bersama Sragen"
+              src="https://maps.google.com/maps?q=Karangmalang,+Sragen+Regency,+Central+Java+57222,+Indonesia&t=&z=13&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Article Reader Modal -->
+    <div class="article-modal" id="articleModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+      <div class="article-modal-backdrop" id="modalBackdrop"></div>
+      <div class="article-modal-dialog">
+        <button type="button" class="modal-close-btn" id="modalCloseBtn" aria-label="Tutup Artikel">&times;</button>
+        <div class="modal-meta">
+          <span class="modal-num" id="modalNum"></span>
+          <span class="modal-date" id="modalDate"></span>
+          <span class="modal-cat" id="modalCat"></span>
+        </div>
+        <h3 class="modal-title" id="modalTitle"></h3>
+        <div class="modal-body" id="modalBody"></div>
+      </div>
+    </div>
+
+    <!-- Privacy Policy & Legal Information Modal -->
+    <div class="article-modal" id="legalModal" role="dialog" aria-modal="true" aria-labelledby="legalModalTitle" hidden>
+      <div class="article-modal-backdrop" id="legalModalBackdrop"></div>
+      <div class="article-modal-dialog">
+        <button type="button" class="modal-close-btn" id="legalModalClose" aria-label="Tutup">&times;</button>
+        <h3 class="modal-title" id="legalModalTitle"></h3>
+        <div class="modal-body" id="legalModalBody"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy" data-i18n="footer.copy">
+        &copy; 2026 PT Usaha Barokah Bersama. Hak Cipta Dilindungi.
+      </p>
+      <div class="footer-links">
+        <button type="button" class="footer-link-btn" id="openPrivacyBtn" data-i18n="footer.privacy">
+          Kebijakan Privasi
+        </button>
+        <span class="footer-sep" aria-hidden="true">•</span>
+        <button type="button" class="footer-link-btn" id="openLegalBtn" data-i18n="footer.legal">
+          Informasi Legal
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
